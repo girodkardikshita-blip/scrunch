@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCRUNCHNEST</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body Styling */
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    /* Header and Navigation */
+    header {
+      background-color: #333;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header nav ul {
+      list-style: none;
+    }
+
+    header nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    header nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: #f9c6c9;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+
+    .hero .btn {
+      background-color: #333;
+      color: white;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      border-radius: 5px;
+    }
+
+    .hero .btn:hover {
+      background-color: #555;
+    }
+
+    /* Shop Section */
+    .shop {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .shop h2 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+    }
+
+    .product-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 30%;
+      margin: 15px 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-card img {
+      width: 200px; /* Set width to 200px */
+      height: 200px; /* Set height to 200px */
+      object-fit: cover; /* Ensures the image covers the area without distortion */
+      border-radius: 8px;
+    }
+
+    .product-card h3 {
+      font-size: 1.5rem;
+      margin: 10px 0;
+    }
+
+    .product-card p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    .add-to-cart {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .add-to-cart:hover {
+      background-color: #0056b3;
+    }
+
+    /* About Section */
+    .about {
+      padding: 50px 20px;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    .about h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 50px 20px;
+      text-align: center;
+      background-color: #f9c6c9;
+    }
+
+    .contact h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>SCRUNCHNEST</h1>
+    <p>"Nest Your Hair in Style"</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="shop">
+    <h2>Our Collection</h2>
+    <div class="product-container">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="C:\Users\TYBCA\Desktop\scrunchnest\img2.jpeg" alt="Floral Scrunchie">
+        <h3>Floral Scrunchie</h3>
+        <p>30/-</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="C:\Users\TYBCA\Desktop\scrunchnest\img3.jpeg" alt="Velvet Scrunchie">
+        <h3>Velvet Scrunchie</h3>
+        <p>40/-</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="C:\Users\TYBCA\Desktop\scrunchnest\img4.jpeg" alt="Silk Scrunchie">
+        <h3>Silk Scrunchie</h3>
+        <p>50/-</p>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>A Homemade scrunchie business offering stylish, eco-friendly designs in styles and premium fabrics, including seasonal collections.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@scrunchnest.com</p>
+    <p>Phone: 8965412378</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 scrunchnest. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
